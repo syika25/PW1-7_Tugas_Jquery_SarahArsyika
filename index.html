@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Praktikum jQuery</h1>
+
+        <div class="section">
+            <h2>1. Hide, Show, Toggle</h2>
+            <button id="hide">Hide</button>
+            <button id="show">Show</button>
+            <button id="toggle">Toggle</button>
+            <p id="text">Ini adalah Harimau</p>
+        </div>
+
+        <div class="section">
+            <h2>2. Animasi</h2>
+            <button id="lebar">Lebar</button>
+            <button id="kecil">Kecil</button>
+            <div id="box"></div>
+        </div>
+
+        <div class="section">
+            <h2>3. Get Text dan HTML</h2>
+            <p id="value">Saya Kuliah di <b>Universitas Suryakancana</b> Cianjur</p>
+            <button id="getText">Text</button>
+            <button id="getHtml">Html</button>
+        </div>
+
+        <div class="section">
+            <h2>4. AJAX</h2>
+            <button id="btn">Tampilkan data ajax</button>
+            <div id="ajax-result"></div>
+        </div>
+
+        <div class="section">
+            <h2>5. Hide/Show Password</h2>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <div class="password-container">
+                    <input type="password" id="password" placeholder="Masukkan password">
+                    <div class="checkbox-container">
+                        <input type="checkbox" id="showPassword">
+                        <label for="showPassword" class="checkbox-label">Tampilkan Password</label>
+                    </div>
+                </div>
+            </div>
+            <div class="demo-result">
+                <p>Password yang dimasukkan: <span id="password-display">*</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
